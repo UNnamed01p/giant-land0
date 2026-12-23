@@ -1,0 +1,7 @@
+assets-src/
+*.log
+.playwright-mcp/
+node_modules/
+*.report.json
+*.raw.png
+__pycache__/
